@@ -1,0 +1,15 @@
+{
+  "name": "smart-project",
+  "version": "1.0.0",
+  "description": "Social Media Analytics & Research Tool",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "install:playwright": "cd backend && npm run install:playwright",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build"
+  }
+}

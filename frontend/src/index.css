@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-slate-900/80 backdrop-blur-sm border border-slate-700/50 rounded-xl;
+  }
+
+  .btn-primary {
+    @apply bg-sky-500 hover:bg-sky-600 text-white font-semibold px-6 py-3 rounded-lg
+           transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed
+           flex items-center gap-2 shadow-lg shadow-sky-500/20;
+  }
+
+  .btn-secondary {
+    @apply bg-slate-700 hover:bg-slate-600 text-slate-100 font-medium px-4 py-2 rounded-lg
+           transition-all duration-200 flex items-center gap-2;
+  }
+
+  .sentiment-positive {
+    @apply text-emerald-400 bg-emerald-400/10 border border-emerald-400/20;
+  }
+
+  .sentiment-negative {
+    @apply text-red-400 bg-red-400/10 border border-red-400/20;
+  }
+
+  .sentiment-neutral {
+    @apply text-slate-400 bg-slate-400/10 border border-slate-400/20;
+  }
+}
